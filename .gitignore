@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+.env
+.env/
+venv/
+
+# Flask runtime data
+instance/
+uploads/
+database/
+datasets/
+
+# Trained model weights & artifacts (too large for standard git)
+models/
+*.h5
+*.ckpt
+*.pkl
+
+# Duplicate/backup artifacts
+dna-cbir/
+templates/index copy.html
+
+# OS
+.DS_Store
+Thumbs.db
